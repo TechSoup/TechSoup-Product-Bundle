@@ -23,7 +23,7 @@ x-civic:
     min_budget: 0
   provenance:
     source: TechSoup VKB
-    vendor_url: https://www.techsoup.org/asana
+    vendor_url: https://www.techsoup.org/products/asana-starter-or-advanced-g-50858-
     last_audited: '2026-05-16'
 ---
 ## Level 1 (Quick Glance)
