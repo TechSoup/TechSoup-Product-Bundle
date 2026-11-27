@@ -1,5 +1,5 @@
 ---
-title: QuickBooks Made Easy for Nonprofits
+title: QuickBooks Made Easy
 type: offer
 x-civic:
   profile: civic/0.5

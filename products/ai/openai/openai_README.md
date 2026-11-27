@@ -1,5 +1,5 @@
 ---
-title: OpenAI for Nonprofits
+title: OpenAI
 type: offer
 x-civic:
   profile: civic/0.5

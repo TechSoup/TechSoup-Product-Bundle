@@ -1,5 +1,5 @@
 ---
-title: Adobe for Nonprofits
+title: Adobe
 type: offer
 x-civic:
   profile: civic/0.5

@@ -1,5 +1,5 @@
 ---
-title: Esri for Nonprofits
+title: Esri
 type: offer
 x-civic:
   profile: civic/0.5

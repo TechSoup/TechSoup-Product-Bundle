@@ -1,34 +1,33 @@
 ---
+title: Cloudinary
 type: offer
-title: Cloudinary for Nonprofits
 x-civic:
   profile: civic/0.5
   status: ACTIVE
   category: Infrastructure
   sub_category: Media Management
+  alias: []
+  relations: []
   offer:
     type: Discount
     summary: Discount level available upon request
-    standard_tier: null
-    savings_estimate: null
     badges:
-    - Discount
+      - Discount
   eligibility:
     eligible_audiences:
-    - nonprofit
+      - nonprofit
     regions:
-    - ALL
+      - ALL
     pcs_subject:
-    - ALL
-    rules: null
+      - ALL
     min_budget: 0
   provenance:
-    last_audited: '2026-05-26'
-    vendor_url: https://cloudinary.com/solutions/industries/cloudinary-for-nonprofits
     source: TechSoup VKB
+    vendor_url: https://cloudinary.com/solutions/industries/cloudinary-for-nonprofits
+    last_audited: '2026-05-26'
 ---
-
 # Cloudinary for Nonprofits
 
 ## Overview
+
 Initial entry for Cloudinary for Nonprofits.

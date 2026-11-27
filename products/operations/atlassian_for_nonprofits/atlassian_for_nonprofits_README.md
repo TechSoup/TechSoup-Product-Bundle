@@ -1,5 +1,5 @@
 ---
-title: Atlassian for Nonprofits
+title: Atlassian
 type: offer
 x-civic:
   profile: civic/0.5

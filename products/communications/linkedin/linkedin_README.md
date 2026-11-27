@@ -1,5 +1,5 @@
 ---
-title: LinkedIn for Nonprofits
+title: LinkedIn
 type: offer
 x-civic:
   profile: civic/0.5

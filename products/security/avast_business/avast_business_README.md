@@ -1,5 +1,5 @@
 ---
-title: Avast Business for Nonprofits
+title: Avast
 type: offer
 x-civic:
   profile: civic/0.5
@@ -11,7 +11,7 @@ x-civic:
   relations: []
   offer:
     type: Donation
-    summary: Donation unlimited licenses (~$8-$12/yr admin fee per license)
+    summary: Donation unlimited business licenses (~$8-$12/yr admin fee per license)
     badges:
       - Donation
   eligibility:

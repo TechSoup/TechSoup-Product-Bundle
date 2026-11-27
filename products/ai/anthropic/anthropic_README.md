@@ -1,5 +1,5 @@
 ---
-title: Anthropic Claude for Nonprofits
+title: Anthropic Claude
 type: offer
 x-civic:
   profile: civic/0.5

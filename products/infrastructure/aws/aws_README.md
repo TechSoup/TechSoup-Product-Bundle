@@ -1,5 +1,5 @@
 ---
-title: Amazon Web Services Nonprofit Program
+title: Amazon Web Services
 type: offer
 x-civic:
   profile: civic/0.5

@@ -1,5 +1,5 @@
 ---
-title: Lenovo for Nonprofits
+title: Lenovo
 type: offer
 x-civic:
   profile: civic/0.5

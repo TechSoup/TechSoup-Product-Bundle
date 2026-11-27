@@ -1,5 +1,5 @@
 ---
-title: Dell Technologies for Nonprofits
+title: Dell Technologies
 type: offer
 x-civic:
   profile: civic/0.5

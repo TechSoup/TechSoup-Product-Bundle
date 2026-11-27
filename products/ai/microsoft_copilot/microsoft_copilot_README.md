@@ -1,5 +1,5 @@
 ---
-title: Microsoft - Copilot for Nonprofits
+title: Microsoft - Copilot
 type: offer
 x-civic:
   profile: civic/0.5

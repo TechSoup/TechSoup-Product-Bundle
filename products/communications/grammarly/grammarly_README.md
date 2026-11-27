@@ -1,41 +1,41 @@
 ---
+title: Grammarly
 type: offer
-title: Grammarly for Nonprofits
 x-civic:
   profile: civic/0.5
   status: ACTIVE
   category: Communications
   sub_category: Writing Assistant
+  alias: []
+  relations: []
   offer:
     type: Discount
     summary: 30% Discount (via TechSoup)
-    standard_tier: ''
-    savings_estimate: ''
     badges:
-    - Discount
+      - Discount
   eligibility:
     eligible_audiences:
-    - nonprofit
+      - nonprofit
     regions:
-    - ALL
+      - ALL
     pcs_subject:
-    - ALL
-    rules: ''
+      - ALL
     min_budget: 0
-    max_budget: null
   provenance:
-    last_audited: '2026-05-26'
-    vendor_url: https://www.techsoup.org/grammarly
     source: products.json (reverse-sync)
+    vendor_url: https://www.techsoup.org/grammarly
+    last_audited: '2026-05-26'
 ---
-
 ## Level 1 (Quick Glance)
+
 30% Discount (via TechSoup)
 
 ## Level 2 (Detailed Eligibility Matrix)
+
 - <!-- TODO: eligibility details -->
 
 ## Level 3 (Implementation & Maintenance Requirements)
+
 - **Technical Prerequisites:** <!-- TODO -->
 - **IT Expertise Required:** <!-- TODO -->
 - **Maintenance Overhead:** <!-- TODO -->

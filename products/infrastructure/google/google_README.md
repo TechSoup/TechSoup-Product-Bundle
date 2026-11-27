@@ -1,5 +1,5 @@
 ---
-title: Google for Nonprofits
+title: Google
 type: offer
 x-civic:
   profile: civic/0.5

@@ -1,5 +1,5 @@
 ---
-title: Buffer for Nonprofits
+title: Buffer
 type: offer
 x-civic:
   profile: civic/0.5

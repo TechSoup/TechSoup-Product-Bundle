@@ -1,5 +1,5 @@
 ---
-title: Google Gemini for Nonprofits
+title: Google Gemini
 type: offer
 x-civic:
   profile: civic/0.5

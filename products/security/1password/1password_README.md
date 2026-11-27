@@ -1,5 +1,5 @@
 ---
-title: 1Password for Nonprofits
+title: 1Password
 type: offer
 x-civic:
   profile: civic/0.5

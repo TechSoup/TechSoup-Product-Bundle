@@ -1,5 +1,5 @@
 ---
-title: Asana for Nonprofits
+title: Asana
 type: offer
 x-civic:
   profile: civic/0.5
