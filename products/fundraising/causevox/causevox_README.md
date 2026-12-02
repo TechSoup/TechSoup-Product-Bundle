@@ -4,7 +4,7 @@ type: offer
 x-civic:
   profile: civic/0.5
   status: ACTIVE
-  category: Operations
+  category: Fundraising
   sub_category: Fundraising
   alias: []
   relations: []
