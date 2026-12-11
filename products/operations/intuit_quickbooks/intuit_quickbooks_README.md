@@ -5,7 +5,7 @@ x-civic:
   profile: civic/0.5
   status: ACTIVE
   category: Operations
-  sub_category: Accounting and Finance
+  sub_category: Accounting & Finance
   alias: []
   relations: []
   offer:
